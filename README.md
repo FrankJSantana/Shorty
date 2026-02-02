@@ -41,6 +41,15 @@ Un acortador de URLs profesional desarrollado con **Java 17** y **Spring Boot**,
    - **Swagger Docs**: [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
    - **H2 Console**: [http://localhost:8080/h2-console](http://localhost:8080/h2-console)
 
+### Despliegue en la Nube (Recomendado)
+Este proyecto incluye un `Dockerfile` para facilitar el despliegue.
+1. Sube este código a GitHub.
+2. Crea una cuenta en **Railway.app** o **Render.com**.
+3. Conecta tu repositorio.
+4. ¡El sistema detectará el Dockerfile y desplegará tu API automáticamente!
+
+> **Nota**: No usar Vercel/Netlify, ya que son para static/frontend sites. Este backend requiere un entorno Java containerizado.
+
 ## 📸 Capturas
 
 *Aquí puedes añadir una captura de tu interfaz web y de Swagger UI.*
