@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shorty | Acortador de URLs Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="background">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Shorty<span>.</span></h1>
+            <p>Transforma tus enlaces largos en algo elegante y rastreable.</p>
+        </header>
+
+        <section class="card">
+            <div class="input-group">
+                <input type="url" id="originalUrl" placeholder="Pega tu URL aquí (ej. https://google.com)" required>
+                <button id="shortenBtn">Acortar </button>
+            </div>
+
+            <div id="result" class="result hidden">
+                <div class="result-header">
+                    <span>¡Listo! Tu URL corta:</span>
+                </div>
+                <div class="result-body">
+                    <input type="text" id="shortUrl" readonly>
+                    <button id="copyBtn">Copiar</button>
+                </div>
+                <p id="clickCount" class="click-count"></p>
+            </div>
+
+            <div id="error" class="error hidden">
+                Ocurrió un error. Por favor, revisa la URL.
+            </div>
+        </section>
+
+        <footer>
+            <p>Franklin Jiménez Santana</p>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
